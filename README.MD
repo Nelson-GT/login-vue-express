@@ -10,7 +10,7 @@ cd login-vue-express
 
 3 - Cree otra consola con la misma ubicación
 
-3 - Escriba en la primera consola. Esto corresponde al backend del proyecto (APIs en Express.js), tenga en cuenta que el puerto por defecto será el puerto 3000, podrá cambiarlo luego en el .env del directorio Backend
+4 - Escriba en la primera consola. Esto corresponde al backend del proyecto (APIs en Express.js), tenga en cuenta que el puerto por defecto será el puerto 3000, podrá cambiarlo luego en el .env del directorio Backend
 ```
 cd backend
 echo PORT=3000 > .env
@@ -18,11 +18,13 @@ npm install
 npm run dev
 ```
 
-4 - Escriba en la segunda consola. Esto corresponde al frontend del proyecto (Elaborado en Vue.js)
+5 - Escriba en la segunda consola. Esto corresponde al frontend del proyecto (Elaborado en Vue.js)
 ```
 cd frontend
 npm install
 npm run dev
 ```
+6 - Por último, ingrese a localhost con el puerto 5173 o presione <a href="http://localhost:5173">aquí</a>
 
-5 - Por último, ingrese a localhost con el puerto 5173 o presione <a href="http://localhost:5173">aquí</a>
+> [!NOTE]
+> Elaborado por: Nelson Guerrero
