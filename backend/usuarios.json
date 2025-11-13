@@ -1,10 +1,15 @@
 {
-    "id": 2,
+    "id": 3,
     "usuarios": [
         {
             "id": 1,
             "email": "admin@admin.com",
             "password": "$2b$10$HlyvI3VutsO5ZvHTND4XTehDkFab1feg2qnLCFUVpLgbIt8mks8SS"
+        },
+        {
+            "id": 2,
+            "email": "nelson@guerrero.com",
+            "password": "$2b$10$GRGU2eFAXvQ1eAsADH30zef26aV3uF4Sk6yX6ntDL.mOpVx61xhUa"
         }
     ]
 }
