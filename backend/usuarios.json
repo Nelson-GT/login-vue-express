@@ -4,7 +4,7 @@
         {
             "id": 1,
             "email": "admin@admin.com",
-            "password": "admin"
+            "password": "$2b$10$HlyvI3VutsO5ZvHTND4XTehDkFab1feg2qnLCFUVpLgbIt8mks8SS"
         }
     ]
 }

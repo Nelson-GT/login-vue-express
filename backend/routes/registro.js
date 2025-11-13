@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const fs = require('fs');
 const path = require('path');
+const bcrypt = require('bcrypt');
 
 const dbPath = path.join(__dirname, '..', 'usuarios.json');
 
@@ -23,7 +24,7 @@ function escribirJson(data) {
     }
 }
 
-router.post('/', (req, res) => {
+router.post('/', async (req, res) => {
     const { email, password } = req.body;
     if (!email || !password) {
         return res.status(400).json({ message: 'Email y contraseña son requeridos' });
@@ -34,10 +35,11 @@ router.post('/', (req, res) => {
     if (userExists) {
         return res.status(400).json({ message: 'El email ya está registrado' });
     }
+    const contraseñaHash = await bcrypt.hash(password, 10);
     const usuarioNuevo = {
         id: usuarios.id,
         email: email,
-        password: password, 
+        password: contraseñaHash, 
     };
     usuarios.usuarios.push(usuarioNuevo);
     usuarios.id = usuarios.id + 1;
